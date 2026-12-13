@@ -2,6 +2,12 @@
   <img src="./assets/frontend-hero-fast.svg" alt="Yusuf Korkmaz — Frontend Engineer" width="100%" loading="eager" />
 </p>
 
+<p align="center">
+  <a href="https://www.yusufkorkmaz.dev/"><b>Yusuf Korkmaz · Portfolio</b></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.yusufkorkmaz.dev/projeler"><b>Projects</b></a>
+</p>
+
 ## I build interfaces that feel finished.
 
 I’m a **frontend-focused software developer** working across web and mobile. I care about the layer users actually touch: visual hierarchy, interaction, responsive behavior, perceived performance, component quality, and the small details that separate a working screen from a polished product.
